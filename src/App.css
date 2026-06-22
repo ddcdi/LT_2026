@@ -1,0 +1,168 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  background: #f5f5f5;
+  color: #111;
+}
+
+button {
+  font: inherit;
+}
+
+input {
+  font: inherit;
+}
+
+.app {
+  width: min(1200px, calc(100vw - 32px));
+  margin: 0 auto;
+  padding: 24px 0;
+}
+
+.app-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  margin-bottom: 16px;
+}
+
+.app-header h1 {
+  margin: 0;
+  font-size: 24px;
+}
+
+.board {
+  position: relative;
+  display: grid;
+  grid-template-columns: repeat(10, 1fr);
+  grid-template-rows: repeat(7, 1fr);
+  width: 100%;
+  aspect-ratio: 10 / 7;
+  background: white;
+  border: 1px solid #222;
+}
+
+.board-cell,
+.center-image {
+  position: relative;
+  min-width: 0;
+  min-height: 0;
+  padding: 0;
+  overflow: hidden;
+  border: 1px solid #222;
+  background: white;
+}
+
+.center-image {
+  display: grid;
+  place-items: center;
+  cursor: pointer;
+}
+
+.board-cell {
+  display: grid;
+  grid-template-rows: 1fr 28px;
+}
+
+.cell-image-button {
+  position: relative;
+  display: grid;
+  place-items: center;
+  min-width: 0;
+  min-height: 0;
+  padding: 0;
+  overflow: hidden;
+  border: 0;
+  border-bottom: 1px solid #222;
+  background: white;
+  cursor: pointer;
+}
+
+.cell-image-button img,
+.center-image img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.center-image {
+  grid-column: 2 / 10;
+  grid-row: 2 / 7;
+  z-index: 1;
+}
+
+.center-image img {
+  object-fit: contain;
+}
+
+.image-placeholder {
+  color: #777;
+  font-size: 12px;
+}
+
+.cell-text-input {
+  width: 100%;
+  min-width: 0;
+  height: 28px;
+  padding: 2px 4px;
+  border: 0;
+  background: white;
+  text-align: center;
+  font-size: 12px;
+  outline: none;
+}
+
+.clear-button {
+  position: absolute;
+  right: 4px;
+  bottom: 4px;
+  padding: 2px 6px;
+  border: 1px solid #222;
+  background: rgba(255, 255, 255, 0.9);
+  font-size: 12px;
+}
+
+.file-input {
+  display: none;
+}
+
+.drinkers-path-cell {
+  position: relative;
+  z-index: 4;
+  display: grid;
+  place-items: center;
+  min-width: 0;
+  min-height: 0;
+  overflow: hidden;
+  border: 3px solid #222;
+  background: white;
+  box-shadow: 0 0 0 3px white;
+  pointer-events: none;
+}
+
+.drinkers-path-cell img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+@media (max-width: 720px) {
+  .app {
+    width: min(100vw - 16px, 1200px);
+    padding: 12px 0;
+  }
+
+  .app-header {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+
+  .board {
+    min-width: 720px;
+  }
+}

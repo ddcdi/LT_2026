@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 180" role="img" aria-label="물">
+  <rect width="240" height="180" fill="#eaf7ff"/>
+  <path d="M120 18C94 52 70 82 70 113c0 32 22 52 50 52s50-20 50-52c0-31-24-61-50-95z" fill="#57b8ff" stroke="#222" stroke-width="6"/>
+  <path d="M100 105c0 18 12 30 29 30" fill="none" stroke="#ffffff" stroke-width="9" stroke-linecap="round"/>
+  <text x="120" y="105" text-anchor="middle" font-family="Arial, sans-serif" font-size="32" font-weight="700" fill="#06324f">물</text>
+</svg>
